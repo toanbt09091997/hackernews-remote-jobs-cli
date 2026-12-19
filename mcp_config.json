@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "hn-jobs-signals": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@apify/actors-mcp-server",
+        "--actors",
+        "toanbd_dev/hackernews-b2b-signals-jobs-monitor"
+      ],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
